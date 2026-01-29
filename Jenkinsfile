@@ -2,7 +2,7 @@ pipeline {
   agent any
 
   environment {
-    APP = 'addressbook-minimal'
+    APP = 'AddressBook'
     DOCKERHUB_NAMESPACE = '<your-dockerhub-username>'   // TODO
     TAG = "${env.BUILD_NUMBER}"
   }
